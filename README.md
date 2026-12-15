@@ -1,17 +1,14 @@
 # HorizonPOS
 
-Download HorizonPOS for Windows and Linux.
-
-This repository holds the HorizonPOS installer files as GitHub Releases. It does not contain source code.
+HorizonPOS downloads for Windows, Linux and Android. This repository holds release downloads only. There is no source code here.
 
 ## Download
 
-Open [Releases](https://github.com/Xenon-Tech-Bahrain/HorizonPOS/releases/latest) and download the file for your system:
+Get the latest version from the [Releases page](https://github.com/Xenon-Tech-Bahrain/HorizonPOS/releases/tag/v0.1.0).
 
-- **Windows:** `HorizonPOS-Setup.exe`
-- **Linux (Debian/Ubuntu):** `HorizonPOS_0.1.0_amd64.deb`
-- **Linux (AppImage):** `HorizonPOS_0.1.0_amd64.AppImage`
+- Windows: [HorizonPOS-Setup.exe](https://github.com/Xenon-Tech-Bahrain/HorizonPOS/releases/download/v0.1.0/HorizonPOS-Setup.exe)
+- Linux (Debian/Ubuntu): [HorizonPOS_0.1.0_amd64.deb](https://github.com/Xenon-Tech-Bahrain/HorizonPOS/releases/download/v0.1.0/HorizonPOS_0.1.0_amd64.deb)
+- Linux (AppImage): [HorizonPOS_0.1.0_amd64.AppImage](https://github.com/Xenon-Tech-Bahrain/HorizonPOS/releases/download/v0.1.0/HorizonPOS_0.1.0_amd64.AppImage)
+- Android: [HorizonPOS-0.1.0-android.apk](https://github.com/Xenon-Tech-Bahrain/HorizonPOS/releases/download/v0.1.0/HorizonPOS-0.1.0-android.apk)
 
-HorizonPOS asks for a license key when it opens. You get a key from Xenon Tech after payment.
-
-Questions: support@xenontech.xyz or WhatsApp +973 3766 1818.
+The desktop apps ask for a license key from Xenon Tech after payment. Contact Xenon Tech to get a license key.
